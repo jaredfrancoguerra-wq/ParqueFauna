@@ -89,7 +89,7 @@ public abstract class Animal {
     // metodos abstractos- cada animal los escribe a su manera
     public abstract void emitirSonido();
     public abstract String obtenerTipoAnimal();
-    public abstract Animal capia();
+    public abstract Animal copia();
      // alimentar ( sobrecarga)
     public void alimentar (){
         setEnergia(Math.min(100, energia + 20 ));
