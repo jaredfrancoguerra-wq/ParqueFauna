@@ -2,9 +2,9 @@ package modelo;
 import contratos.Caminante;
 import contratos.Trepador;
 
-public class Kola extends Mamifero implements Caminante,Trepador {
+public class Koala extends Mamifero implements Caminante,Trepador {
 
-    public Kola(int id, String nombre, int edad, double peso, int energia, String habitat, String tipoPelaje) {
+    public Koala(int id, String nombre, int edad, double peso, int energia, String habitat, String tipoPelaje) {
         super(id, nombre, edad, peso, energia, habitat, tipoPelaje);
     }
     @Override
@@ -29,8 +29,8 @@ public class Kola extends Mamifero implements Caminante,Trepador {
     }
 
     @Override
-    public Kola copia() {
-        Kola copia = new Kola(getId(),getNombre(),getEdad(),getPeso(),getEnergia(),getHabitat(),getTipoPelaje());
+    public Koala copia() {
+        Koala copia = new Koala(getId(),getNombre(),getEdad(),getPeso(),getEnergia(),getHabitat(),getTipoPelaje());
         copia.setCantidadAlimentos(getCantidadAlimentos());
         return copia;
     }
