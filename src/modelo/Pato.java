@@ -9,7 +9,7 @@ public class Pato extends Ave implements Volador, Nadador, Caminante{
     }
     @Override
     public void emitirSonido(){
-        System.out.println(getNombre()+ "dice : cuac cuac");
+        System.out.println(getNombre()+ " dice : cuac cuac");
     }
     @Override
     public String obtenerTipoAnimal(){
@@ -18,19 +18,19 @@ public class Pato extends Ave implements Volador, Nadador, Caminante{
     @Override
     public void volar(){
       if(consumirEnergia(15)){
-          System.out.println(getNombre()+"esta volando");
+          System.out.println(getNombre()+ " esta volando");
       }
     }
     @Override
     public void nadar(){
         if (consumirEnergia(10)){
-            System.out.println(getNombre()+ "esta nadando");
+            System.out.println(getNombre()+ " esta nadando");
         }
     }
     @Override
     public void caminar(){
         if(consumirEnergia(5)){
-            System.out.println(getNombre()+"esta caminando");
+            System.out.println(getNombre()+ " esta caminando");
         }
     }
     @Override

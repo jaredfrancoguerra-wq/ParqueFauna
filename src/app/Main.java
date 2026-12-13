@@ -1,7 +1,5 @@
 package app;
-
 import modelo.Pato;
-
 public class Main {
     public static void main(String[] args) {
         Pato p = new Pato(1, "Donald", 2, 3.5, 100, "Lago", 0.9);
