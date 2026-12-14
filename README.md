@@ -1,5 +1,7 @@
 # Sistema de gestión de un Parque de Fauna
 
+nombre : Jared Franco fecha :13/13/26
+
 Proyecto en Java de Programación Orientada a Objetos. Permite registrar,
 consultar, clasificar y administrar animales de un parque, controlar su
 energía y alimentación, ejecutar actividades y generar estadísticas.
