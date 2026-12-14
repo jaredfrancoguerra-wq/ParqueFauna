@@ -102,7 +102,7 @@ public abstract class Animal {
         setEnergia(Math.min(100, energia +( cantidad * 5 )));
     }
     // descansar ( sobrecarga)
-    public void descanzar (){
+    public void descansar (){
         setEnergia(Math.min(100 ,energia +10));
     }
     public void descansar (int minutos){
